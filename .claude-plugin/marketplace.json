@@ -1,0 +1,25 @@
+{
+  "name": "rhetorica",
+  "owner": {
+    "name": "Derek Hanson",
+    "url": "https://github.com/dhanson-wp"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the Rhetorica rhetoric and communication skills plugin.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "rhetorica",
+      "description": "A rhetorical critic for your work and a quality bar for your agent's. Coach mode or Auto mode.",
+      "version": "0.1.0",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/dhanson-wp/rhetorica",
+      "author": {
+        "name": "Derek Hanson",
+        "url": "https://github.com/dhanson-wp"
+      }
+    }
+  ]
+}

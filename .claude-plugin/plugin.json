@@ -1,0 +1,23 @@
+{
+  "name": "rhetorica",
+  "description": "A rhetorical critic for your work and a quality bar for your agent's: feedback and fixes for writing, decks, pages, charts, images, talks, and interfaces, grounded in classical rhetoric and professional communication. Coach mode walks you through fixes; Auto mode applies them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Derek Hanson",
+    "url": "https://github.com/dhanson-wp"
+  },
+  "homepage": "https://github.com/dhanson-wp/rhetorica",
+  "repository": "https://github.com/dhanson-wp/rhetorica",
+  "license": "MIT",
+  "keywords": [
+    "rhetoric",
+    "writing",
+    "editing",
+    "document-design",
+    "data-visualization",
+    "technical-communication",
+    "presentations",
+    "ux-writing",
+    "agent-skills"
+  ]
+}

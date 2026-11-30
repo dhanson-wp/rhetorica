@@ -1,0 +1,40 @@
+{
+  "name": "rhetorica",
+  "version": "0.1.0",
+  "description": "A rhetorical critic for your work and a quality bar for your agent's: feedback and fixes for writing, decks, pages, charts, images, talks, and interfaces, grounded in classical rhetoric and professional communication. Coach mode walks you through fixes; Auto mode applies them.",
+  "author": {
+    "name": "Derek Hanson",
+    "url": "https://github.com/dhanson-wp"
+  },
+  "homepage": "https://github.com/dhanson-wp/rhetorica",
+  "repository": "https://github.com/dhanson-wp/rhetorica",
+  "license": "MIT",
+  "keywords": [
+    "rhetoric",
+    "writing",
+    "editing",
+    "document design",
+    "data visualization",
+    "technical communication"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rhetorica",
+    "shortDescription": "Rhetorical critique and fixes for any work",
+    "longDescription": "Rhetorica is a rhetorical critic for your own work. It critiques work against the rhetoric, technical communication, and design canon and recommends concrete fixes. Coach mode walks you through them one at a time; Auto mode applies them and returns a change log. Map the rhetorical situation, check genre fit, test a chart's honesty, audit a document's design, and simulate a real reader. Rhetorica is inspired by the published work of Aristotle, Cicero, Burke, Miller, Katz, Fish, Williams, Bernhardt, Kostelnick, Tufte, Kress and van Leeuwen, Selber, and Schriver. It is not affiliated with or endorsed by them.",
+    "developerName": "Derek Hanson",
+    "category": "Productivity",
+    "capabilities": [
+      "Critique",
+      "Coach",
+      "Auto-fix"
+    ],
+    "websiteURL": "https://github.com/dhanson-wp/rhetorica",
+    "privacyPolicyURL": "https://github.com/dhanson-wp/rhetorica/blob/main/PRIVACY.md",
+    "defaultPrompt": [
+      "Coach me through a review of (my draft)",
+      "Review and fix (this chart you made)",
+      "Run a full rhetorical review of (text)"
+    ]
+  }
+}
