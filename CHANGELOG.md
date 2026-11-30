@@ -2,7 +2,7 @@
 
 All notable changes to Rhetorica are recorded here. This project follows [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] — Unreleased
+## [0.1.0] - 2026-11-30
 
 ### Added
 - 15 lens skills: `rhetorical-situation`, `canons-review`, `delivery`, `identification`, `genre-fit`, `ethics-check`, `sentence-logic`, `clarity-revision`, `page-structure`, `document-design`, `data-display`, `image-composition`, `digital-literacies`, `reader-test`, `full-review`.
