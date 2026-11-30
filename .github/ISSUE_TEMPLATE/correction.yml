@@ -1,0 +1,31 @@
+name: Correct a framework or citation
+description: Report a misrepresented framework, a wrong citation, or a request from a cited author or rights holder.
+labels: ["accuracy"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: "e.g., document-design"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's inaccurate?
+      description: Quote the line from the skill.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: What the source says
+      description: Citation with page or chapter. Please paraphrase rather than paste long passages.
+    validations:
+      required: true
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Author or rights holder
+      options:
+        - label: I am the cited author, or I represent them or the rights holder.

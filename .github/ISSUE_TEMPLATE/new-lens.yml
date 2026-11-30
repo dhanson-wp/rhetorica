@@ -1,0 +1,36 @@
+name: Propose a new lens
+description: Suggest a framework from rhetoric, writing, technical communication, or design to add as a skill.
+labels: ["new-lens"]
+body:
+  - type: input
+    id: framework
+    attributes:
+      label: Framework and scholar
+      placeholder: "e.g., Design thinking — Jason Tham"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary source(s)
+      description: Full citations. Note any graduate syllabi or reading lists where it appears.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: WOVEN mode(s)
+      multiple: true
+      options: [Written, Oral, Visual, Electronic, Nonverbal, All]
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: What would the agent check and output?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example input and expected review

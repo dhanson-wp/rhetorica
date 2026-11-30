@@ -1,0 +1,30 @@
+name: A skill didn't work well
+description: A lens gave a weak, wrong, or confusing review.
+labels: ["feedback"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Agent and model
+      placeholder: "e.g., Claude Code, Claude Opus 5.5"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked
+      description: Remove anything private or confidential.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened vs. what you expected
+    validations:
+      required: true
