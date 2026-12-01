@@ -10,7 +10,7 @@ Most AI writing skills tell your agent what not to do. Rhetorica teaches it what
 
 [![MIT license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 [![Validate](https://github.com/dhanson-wp/rhetorica/actions/workflows/validate.yml/badge.svg)](https://github.com/dhanson-wp/rhetorica/actions/workflows/validate.yml)
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-15-8a2be2?style=flat-square)](https://agentskills.io)
+[![Agent Skills](https://img.shields.io/github/directory-file-count/dhanson-wp/rhetorica/skills?type=dir&label=Agent%20Skills&color=8a2be2&style=flat-square)](https://agentskills.io)
 [![skills.sh](https://skills.sh/b/dhanson-wp/rhetorica)](https://skills.sh/dhanson-wp/rhetorica)
 [![GitHub stars](https://img.shields.io/github/stars/dhanson-wp/rhetorica?style=flat-square&logo=github)](https://github.com/dhanson-wp/rhetorica/stargazers)
 
