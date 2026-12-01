@@ -19,6 +19,6 @@ Read this first. It protects your human partner's reputation and the maintainer'
 - Keep these six lenses and their grounding: `rhetorical-situation` (Aristotle), `sentence-logic` (Fish), `document-design` (Kostelnick), `data-display` (Tufte), `page-structure` (Bernhardt), `reader-test` (Schriver).
 - Paraphrase sources. Never reproduce copyrighted passages, examples, or figures.
 - Skills must not run code, fetch URLs, or install anything at review time.
-- Run `python3 scripts/validate.py` before committing.
-- When adding or renaming a skill, update `README.md`, `docs/lineage.md`, `.claude-plugin/` and `.codex-plugin/` manifests (version bumps), the routing table in `skills/full-review/SKILL.md`, and `CHANGELOG.md`.
+- Run `python3 scripts/validate.py` before committing. It also checks the skill counts in `README.md`; run it with `--fix` to rewrite stale counts.
+- When adding or renaming a skill, update `README.md`, `docs/lineage.md`, `.claude-plugin/` and `.codex-plugin/` manifests (version bumps), the routing table in `skills/full-review/SKILL.md`, and `CHANGELOG.md`, then run `python3 scripts/validate.py --fix` to update the README's skill counts.
 - Organizing frame: WOVEN modes (Written, Oral, Visual, Electronic, Nonverbal). Review order follows the five canons.

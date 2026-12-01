@@ -47,4 +47,4 @@ Agents are welcome to help, but you post the issue, so you own it. Report one pr
 
 - One lens per PR.
 - Include at least one worked example in `examples/` if you can.
-- Run the frontmatter check: `python3 scripts/validate.py`.
+- Run the check: `python3 scripts/validate.py`. It checks skill frontmatter and the skill counts in `README.md`. If you added or removed a skill, run it with `--fix` to update the counts.
