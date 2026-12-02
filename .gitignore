@@ -25,6 +25,9 @@ Thumbs.db
 drafts/
 private/
 docs/plans/
+# Brand work, explainer videos, and narration audio stay local.
+design/
+.impeccable/
 
 # --- Build, test, and tool artifacts ---
 dist/
