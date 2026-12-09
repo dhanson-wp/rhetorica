@@ -2,6 +2,11 @@
 
 All notable changes to Rhetorica are recorded here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- `scripts/validate.py` checks that every skill has a row in the README, `docs/lineage.md`, and `full-review` routing tables, and that `VERSION`, the `.claude-plugin/` and `.codex-plugin/` manifests, and the latest `CHANGELOG.md` release agree.
+
 ## [0.1.0] - 2026-11-30
 
 ### Added
