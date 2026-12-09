@@ -47,4 +47,4 @@ Agents are welcome to help, but you post the issue, so you own it. Report one pr
 
 - One lens per PR.
 - Include at least one worked example in `examples/` if you can.
-- Run the check: `python3 scripts/validate.py`. It checks skill frontmatter and the skill counts in `README.md`. If you added or removed a skill, run it with `--fix` to update the counts.
+- Run the check: `python3 scripts/validate.py`. It checks skill frontmatter, the skill counts in `README.md`, that every skill has a row in the README, `docs/lineage.md`, and `full-review` tables, and that `VERSION` matches the plugin manifests and the latest `CHANGELOG.md` release. If you added or removed a skill, run it with `--fix` to update the counts. `--fix` does not add table rows; write those by hand.
